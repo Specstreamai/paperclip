@@ -574,6 +574,7 @@ We welcome contributions. See the [contributing guide](CONTRIBUTING.md) for deta
 - [Twitter / X](https://x.com/papercliping) — Follow updates and announcements
 - [GitHub Issues](https://github.com/paperclipai/paperclip/issues) — bugs and feature requests
 - [GitHub Discussions](https://github.com/paperclipai/paperclip/discussions) — ideas and RFC
+- [SpecStream MCP Server](https://specstream.ai/docs) : Live web search, URL extraction, and 17M+ structured CSV datasets with verifiable source URLs over MCP and REST.
 
 <br/>
 
